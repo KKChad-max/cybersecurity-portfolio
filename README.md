@@ -30,11 +30,11 @@ My goal: land a role as a **Security Analyst** and keep growing on the blue team
 | **OverTheWire Bandit 0–25** | ✅ Completed & Documented |
 | **NCC Level 4 Diploma in Computing** | ✅ **Completed (8 Modules)** |
 | **LetsDefend SOC Analyst Learning Path** | 🚧 In Progress |
-| **ISC² Certified in Cybersecurity (CC)** | 🎯 Targeting October 2026 |
-| **TryHackMe SAL1** | 🎯 Targeting November 2026 |
-| **CompTIA Security+ (SY0-701)** | 🎯 Targeting December 2026 |
-| **HTB Silver Certifications (5 exams)** | 🎯 Targeting Dec 2026 – Mar 2027 |
-| **TryHackMe SAL2** | 🎯 Targeting April 2027 |
+| **ISC² Certified in Cybersecurity (CC)** | ✅ Earned |
+| **TryHackMe SAL1** | 🎯 Targeting February 2027 |
+| **CompTIA Security+ (SY0-701)** | 🎯 Targeting February 2027 |
+| **HTB Silver Certifications (5 exams)** | 🎯 Targeting Jan 2027 – Apr 2027 |
+| **TryHackMe SAL2** | 🎯 Targeting May 2027 |
 
 ---
 
@@ -85,11 +85,11 @@ Linux Fundamentals · Python Automation · Home Lab · Google Cybersecurity (9/9
 
 | Period | Focus | Goal |
 | :--- | :--- | :--- |
-| **Sept – Oct 20** | LetsDefend | Complete the SOC Analyst Learning Path |
-| **Beginning Oct** | ISC² CC Exam | Earn the Certified in Cybersecurity credential |
-| **Early Nov** | TryHackMe + SAL1 | Complete rooms and earn SAL1 |
-| **Early Dec** | CompTIA Security+ | Pass the SY0-701 exam |
-| **Late Dec – Mar 2027** | HackTheBox Silver | Complete 5 HTB certification exams (Junior Associate, Pen Testing, Web Exploitation, Defensive Analyst, Offensive AI) |
+| **Sept – Dec 20** | LetsDefend | Complete the SOC Analyst Learning Path |
+| **End of Dec** | ISC² CC Exam | Earn the Certified in Cybersecurity credential |
+| **Early Jan** | TryHackMe + SAL1 | Complete rooms and earn SAL1 |
+| **End Jan** | CompTIA Security+ | Pass the SY0-701 exam |
+| **Late Jan – Apr 2027** | HackTheBox Silver | Complete 5 HTB certification exams (Junior Associate, Pen Testing, Web Exploitation, Defensive Analyst, Offensive AI) |
 
 ---
 
